@@ -96,17 +96,8 @@ git push origin main
 
 Les trois jobs doivent réussir si les dépendances sont installées et le secret correctement défini.
 
-## 6. Vérifier les scripts localement
+<img width="347" height="176" alt="image" src="https://github.com/user-attachments/assets/632e3419-fd16-4fac-8cd3-6a5c09a0489b" />
+<img width="340" height="190" alt="image" src="https://github.com/user-attachments/assets/59e0dc20-b5a3-4002-b662-05eee03e86de" />
+<img width="308" height="123" alt="image" src="https://github.com/user-attachments/assets/71d8e0e9-efd7-45e7-a6ea-7fb4f5ec38de" />
 
-```bash
-npm run build
-npm run test:offline
-bash scripts/build-info.sh
-DEPLOY_TOKEN=jeton-fictif GITHUB_SHA="$(git rev-parse HEAD)" bash scripts/deploy.sh
-```
 
-Le dernier exemple est une simulation locale et nécessite un commit Git. Le script ne révèle jamais le token. Le déploiement est simulé même dans GitHub Actions : version.txt sert de preuve de l'étape CD.
-
-## 7. Exercice sur les déclencheurs
-
-Pour autoriser les PR à destination de toutes les branches, supprimer le filtre branches sous pull_request. Garder push limité à main et la condition du job deploy.
