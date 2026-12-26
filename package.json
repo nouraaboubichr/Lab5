@@ -1,0 +1,19 @@
+{
+  "name": "ci-cd-lab",
+  "version": "1.0.0",
+  "description": "API Express pour le TP CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "build": "node --check app.js && node --check handlers.js",
+    "test": "jest --runInBand",
+    "test:offline": "node --test scripts/handlers.test.cjs"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "supertest": "7.0.0"
+  }
+}
